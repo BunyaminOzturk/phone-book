@@ -1,0 +1,15 @@
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/bin/Debug/net8.0/phone-book
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/bin/Debug/net8.0/phone-book.deps.json
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/bin/Debug/net8.0/phone-book.runtimeconfig.json
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/bin/Debug/net8.0/phone-book.dll
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/bin/Debug/net8.0/phone-book.pdb
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/obj/Debug/net8.0/phone-book.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/obj/Debug/net8.0/phone-book.AssemblyInfoInputs.cache
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/obj/Debug/net8.0/phone-book.AssemblyInfo.cs
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/obj/Debug/net8.0/phone-book.csproj.CoreCompileInputs.cache
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/obj/Debug/net8.0/phone-book.sourcelink.json
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/obj/Debug/net8.0/phone-book.dll
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/obj/Debug/net8.0/refint/phone-book.dll
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/obj/Debug/net8.0/phone-book.pdb
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/obj/Debug/net8.0/phone-book.genruntimeconfig.cache
+/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/obj/Debug/net8.0/ref/phone-book.dll

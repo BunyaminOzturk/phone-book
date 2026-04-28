@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "W0dN0veK+Qs=",
+  "success": true,
+  "projectFilePath": "/Users/bujo/Desktop/patika/c#/4-Nesneye-dayali-programlama/proje-1/phone-book/phone-book.csproj",
+  "expectedPackageFiles": [
+    "/Users/bujo/.nuget/packages/microsoft.netcore.app.ref/8.0.25/microsoft.netcore.app.ref.8.0.25.nupkg.sha512",
+    "/Users/bujo/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.25/microsoft.aspnetcore.app.ref.8.0.25.nupkg.sha512",
+    "/Users/bujo/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.25/microsoft.netcore.app.host.osx-arm64.8.0.25.nupkg.sha512"
+  ],
+  "logs": []
+}
